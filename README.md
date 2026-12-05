@@ -1,8 +1,8 @@
 # The World in One Day — Friday 4 December 2026
 
-[![make.fun](https://make.fun/badge/news-image-20261204/YA0King/makefun-news-image-20261204.svg)](https://make.fun)
-[![make.fun](https://make.fun/badge/news-image-20261204/YA0King/makefun-news-image-20261204/entries.svg)](https://make.fun)
-[![make.fun](https://make.fun/badge/news-image-20261204/YA0King/makefun-news-image-20261204/score.svg)](https://make.fun)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/YA0King/makefun-news-image-20261204-v3/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/YA0King/makefun-news-image-20261204-v3/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 One page, one day: 42 verified stories from Friday 4 December 2026
 (UTC), drawn as a single 1024×1024 newspaper front page.
